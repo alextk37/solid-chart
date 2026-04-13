@@ -1,0 +1,18 @@
+{
+    "name": "solana-chart",
+    "version": "1.0.0",
+    "description": "SOL/USDT charts",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "author": "alextk37",
+    "devDependencies": {
+        "solid-js": "^1.9.10",
+        "vite": "^7.2.4",
+        "vite-plugin-solid": "^2.11.10",
+        "normalize.css": "^8.0.1"
+    }
+}
